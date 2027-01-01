@@ -45,7 +45,7 @@ magpie quota                          # 看光子余额卡片
    在官方登录页里用**手机号 + 验证码**（或扫码 / 邮箱）登录；官方页 postMessage 回 token，页面 POST 给本地服务，自动写入登录态。
 2. **brmToken** —— 浏览器登录 bohrium.com 后按 F12 → Application（应用）→ Cookies → `https://www.bohrium.com` → 在列表里找到 `brmToken`，复制 Value（`eyJhbGciOi…` 开头的长串）；或 `bohrium-proxy/config.json` 的 `bohrium_token`。
 
-账号显示名：登录完成后读 `/bohrapi/v1/account/info`，用 `userName`（`bohrXXXX`）当 `accountId`；`userId` 只存成 `uid`，重登时用来对上同一个账号。资料拿不到才退回 userId 数字或 JWT 里的 id。
+账号显示名：登录完成后读 `/bohrapi/v1/account/info`，用 `userName`（账号昵称）当 `accountId`；`userId` 只存成 `uid`，重登时用来对上同一个账号。资料拿不到才退回 userId 数字或 JWT 里的 id。
 
 登录后模型在 agent 里叫 `bohrium-scix/<模型 id>`，例如：
 
